@@ -1,4 +1,4 @@
-Hola! Estas en la wiki del sistema  _**+SABER**_.
+¡Hola! Estas en la wiki del sistema  _**+SABER**_.
 
 
 Explora las secciones para conocer cómo funciona cada módulo y cómo interactuar con el sistema de manera eficiente.
